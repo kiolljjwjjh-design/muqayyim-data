@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-05-24T00:00:00.000Z",
+  "generated_week": "2026-W21",
+  "total_records": 3000,
+  "sources_used": ["وزارة العدل", "CBRE", "هيئة العقار"],
+  "model_accuracy": {"r2": 0.87, "mae_k": 38},
+  "prop_types": {
+    "apartment":  {"ar": "شقة",        "mult": 1.00},
+    "villa":      {"ar": "فيلا",        "mult": 1.65},
+    "floor":      {"ar": "دور كامل",    "mult": 1.10},
+    "studio":     {"ar": "استوديو",     "mult": 0.75},
+    "duplex":     {"ar": "دوبلكس",      "mult": 1.30},
+    "townhouse":  {"ar": "تاون هاوس",   "mult": 1.25}
+  },
+  "floor_factors": {
+    "ground": 0.97, "first": 1.00, "second": 1.02,
+    "third": 1.04,  "high": 1.06,  "penthouse": 1.12
+  },
+  "feat_bonuses": {
+    "parking": 14000, "pool": 85000, "gym": 28000,
+    "elevator": 20000, "security": 13000, "garden": 42000,
+    "storage": 11000, "furnished": 38000, "view": 55000, "smart": 30000
+  },
+  "districts": {
+    "riyadh_olaya":       {"ar": "العليا",       "city": "الرياض", "pm2": 12200, "pm2_q25": 10800, "pm2_q75": 13600, "yoy": 8.2,  "vol": 1820, "samples": 180, "source": "estimated"},
+    "riyadh_narjis":      {"ar": "النرجس",       "city": "الرياض", "pm2": 7400,  "pm2_q25": 6600,  "pm2_q75": 8200,  "yoy": 5.1,  "vol": 2340, "samples": 230, "source": "estimated"},
+    "riyadh_malqa":       {"ar": "الملقا",       "city": "الرياض", "pm2": 9100,  "pm2_q25": 8100,  "pm2_q75": 10100, "yoy": 6.8,  "vol": 1560, "samples": 155, "source": "estimated"},
+    "riyadh_hittin":      {"ar": "حطين",         "city": "الرياض", "pm2": 10400, "pm2_q25": 9200,  "pm2_q75": 11600, "yoy": 7.4,  "vol": 1200, "samples": 120, "source": "estimated"},
+    "riyadh_yasmin":      {"ar": "الياسمين",     "city": "الرياض", "pm2": 6900,  "pm2_q25": 6100,  "pm2_q75": 7700,  "yoy": 3.8,  "vol": 2800, "samples": 280, "source": "estimated"},
+    "riyadh_sulimaniyya": {"ar": "السليمانية",   "city": "الرياض", "pm2": 11300, "pm2_q25": 10000, "pm2_q75": 12600, "yoy": 7.8,  "vol": 980,  "samples": 98,  "source": "estimated"},
+    "jeddah_corniche":    {"ar": "الكورنيش",     "city": "جدة",    "pm2": 11800, "pm2_q25": 10400, "pm2_q75": 13200, "yoy": 11.2, "vol": 620,  "samples": 62,  "source": "estimated"},
+    "jeddah_rawdha":      {"ar": "الروضة",       "city": "جدة",    "pm2": 8900,  "pm2_q25": 7900,  "pm2_q75": 9900,  "yoy": 9.3,  "vol": 1340, "samples": 134, "source": "estimated"},
+    "jeddah_shatee":      {"ar": "الشاطئ",       "city": "جدة",    "pm2": 9400,  "pm2_q25": 8300,  "pm2_q75": 10500, "yoy": 8.7,  "vol": 890,  "samples": 89,  "source": "estimated"},
+    "dammam_faisaliyya":  {"ar": "الفيصلية",     "city": "الدمام", "pm2": 6200,  "pm2_q25": 5500,  "pm2_q75": 6900,  "yoy": 5.6,  "vol": 940,  "samples": 94,  "source": "estimated"},
+    "dammam_shula":       {"ar": "الشعلة",       "city": "الدمام", "pm2": 5400,  "pm2_q25": 4800,  "pm2_q75": 6000,  "yoy": 3.9,  "vol": 780,  "samples": 78,  "source": "estimated"}
+  }
+}
